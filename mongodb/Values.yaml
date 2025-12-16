@@ -1,5 +1,5 @@
 deployment:
   imageRepo: nandhyalakarthikreddy/mongodb
   imageVersion: v1
-service:
+Service:
   type: ClusterIP
